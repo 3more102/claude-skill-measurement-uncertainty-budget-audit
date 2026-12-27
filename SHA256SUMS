@@ -1,0 +1,10 @@
+f30b1c88ad04d5f056610a91c8315aef92b9d95eb2966cc89be825f5795bd79a  ./.claude/skills/measurement-uncertainty-budget-audit/SKILL.md
+1720d15ef18cf1bbaae3b6188d3dff28df2bec02ac6117ef63d2242227465540  ./.claude/skills/measurement-uncertainty-budget-audit/references/manifest.md
+f58502ff83f0dbd417a45043d857f9d85e08c8a33146ed042a8761e21e1f569d  ./.claude/skills/measurement-uncertainty-budget-audit/scripts/audit.py
+4b4d938fdeeabc215d41086e7942e441aa443e8cda73eacdccafd58dc28cde0a  ./README.md
+e016570869ef01bdd41dd61bd0808ee0c5d551af7695ea50286e339469109769  ./evidence/clean-report.json
+f02e74cd5dc39fad12c4fb638eea34ec9f9185c379dd1d17ffa7258cc7111da6  ./evidence/exceeds-report.json
+7909fcc64ca772c84c8406ae4d5aaaef7e9e29c36188a94faf519fe01e841407  ./evidence/native-cli-tests.txt
+9ba63b8097881a1a3d18b46d8f2bdbedc3bb3f8c02e84d4a2bd021044dafb2a0  ./examples/clean.json
+37e27fd9fb637881c9a4fafa965f8b849bc51e2a22586b444ee0447cbc90014a  ./examples/exceeds.json
+730d2387ae274d3dcb7132cebcd3d597136d117f9c72ad90aecf3265b47bb5a2  ./tests/test_audit.py

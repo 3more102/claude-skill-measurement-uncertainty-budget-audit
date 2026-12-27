@@ -1,0 +1,62 @@
+{
+  "combined_standard_uncertainty_approx": "5.000000000000000000000000000000000000000E-1",
+  "combined_variance_exact": {
+    "denominator": "4",
+    "numerator": "1"
+  },
+  "contribution_count": 2,
+  "contributions": [
+    {
+      "contribution_index": 1,
+      "fraction_of_total_variance": {
+        "denominator": "25",
+        "numerator": "9"
+      },
+      "signed_output_standard_uncertainty": {
+        "denominator": "10",
+        "numerator": "-3"
+      },
+      "variance": {
+        "denominator": "100",
+        "numerator": "9"
+      }
+    },
+    {
+      "contribution_index": 2,
+      "fraction_of_total_variance": {
+        "denominator": "25",
+        "numerator": "16"
+      },
+      "signed_output_standard_uncertainty": {
+        "denominator": "5",
+        "numerator": "2"
+      },
+      "variance": {
+        "denominator": "25",
+        "numerator": "4"
+      }
+    }
+  ],
+  "coverage_factor": {
+    "denominator": "1",
+    "numerator": "2"
+  },
+  "display_decimal_significant_digits": 40,
+  "exceeds_declared_limit": false,
+  "expanded_uncertainty_approx": "1.000000000000000000000000000000000000000E+0",
+  "expanded_uncertainty_squared_exact": {
+    "denominator": "1",
+    "numerator": "1"
+  },
+  "largest_variance_indices": [
+    2
+  ],
+  "max_expanded_uncertainty": {
+    "denominator": "1",
+    "numerator": "1"
+  },
+  "output_unit": "mm",
+  "review_reasons": [],
+  "scope": "declared independent linear uncertainty budget only",
+  "status": "PASS"
+}

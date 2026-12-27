@@ -1,0 +1,22 @@
+{
+  "schema": "measurement-uncertainty-budget-v1",
+  "model": "independent-linear",
+  "independence_confirmed": true,
+  "output_unit": "mm",
+  "coverage_factor": "2",
+  "max_expanded_uncertainty": "0.999999999999999999999999999999999999999",
+  "contributions": [
+    {
+      "id": "synthetic-a",
+      "standard_uncertainty": "0.3",
+      "sensitivity": "-1",
+      "contribution_unit": "mm"
+    },
+    {
+      "id": "synthetic-b",
+      "standard_uncertainty": "0.2",
+      "sensitivity": "2",
+      "contribution_unit": "mm"
+    }
+  ]
+}

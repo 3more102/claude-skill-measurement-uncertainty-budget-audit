@@ -1,0 +1,49 @@
+test_bad_id (test_audit.CLI.test_bad_id) ... ok
+test_blank_unit (test_audit.CLI.test_blank_unit) ... ok
+test_coverage_factor_fraction (test_audit.CLI.test_coverage_factor_fraction) ... ok
+test_directory (test_audit.CLI.test_directory) ... ok
+test_duplicate_ids (test_audit.CLI.test_duplicate_ids) ... ok
+test_duplicate_json_key (test_audit.CLI.test_duplicate_json_key) ... ok
+test_empty_entries (test_audit.CLI.test_empty_entries) ... ok
+test_exact_boundary_fixture (test_audit.CLI.test_exact_boundary_fixture) ... ok
+test_extra_correlation_unsupported (test_audit.CLI.test_extra_correlation_unsupported) ... ok
+test_extra_row_covariance_unsupported (test_audit.CLI.test_extra_row_covariance_unsupported) ... ok
+test_fraction_literal_invalid (test_audit.CLI.test_fraction_literal_invalid) ... ok
+test_independence_false (test_audit.CLI.test_independence_false) ... ok
+test_independence_integer_not_true (test_audit.CLI.test_independence_integer_not_true) ... ok
+test_invalid_utf8 (test_audit.CLI.test_invalid_utf8) ... ok
+test_large_exponent_invalid (test_audit.CLI.test_large_exponent_invalid) ... ok
+test_large_magnitude_exact (test_audit.CLI.test_large_magnitude_exact) ... ok
+test_leaf_symlink (test_audit.CLI.test_leaf_symlink) ... ok
+test_limit_zero_nonzero_variance (test_audit.CLI.test_limit_zero_nonzero_variance) ... ok
+test_missing_file (test_audit.CLI.test_missing_file) ... ok
+test_negative_k (test_audit.CLI.test_negative_k) ... ok
+test_negative_limit (test_audit.CLI.test_negative_limit) ... ok
+test_negative_sensitivity_no_cancellation (test_audit.CLI.test_negative_sensitivity_no_cancellation) ... ok
+test_negative_u (test_audit.CLI.test_negative_u) ... ok
+test_no_limit_review (test_audit.CLI.test_no_limit_review) ... ok
+test_nonfinite_json (test_audit.CLI.test_nonfinite_json) ... ok
+test_nonfinite_string (test_audit.CLI.test_nonfinite_string) ... ok
+test_numeric_json_value_rejected (test_audit.CLI.test_numeric_json_value_rejected) ... ok
+test_one_decimal_unit_below_threshold (test_audit.CLI.test_one_decimal_unit_below_threshold) ... ok
+test_repeat (test_audit.CLI.test_repeat) ... ok
+test_scientific_notation (test_audit.CLI.test_scientific_notation) ... ok
+test_seeded_independent_integer_oracles (test_audit.CLI.test_seeded_independent_integer_oracles) ... ok
+test_small_magnitude_exact (test_audit.CLI.test_small_magnitude_exact) ... ok
+test_tied_largest (test_audit.CLI.test_tied_largest) ... ok
+test_too_large (test_audit.CLI.test_too_large) ... ok
+test_too_many_digits (test_audit.CLI.test_too_many_digits) ... ok
+test_unicode_unit (test_audit.CLI.test_unicode_unit) ... ok
+test_unit_mismatch (test_audit.CLI.test_unit_mismatch) ... ok
+test_unknown_model (test_audit.CLI.test_unknown_model) ... ok
+test_variance_shares_exact_sum (test_audit.CLI.test_variance_shares_exact_sum) ... ok
+test_ws_invalid (test_audit.CLI.test_ws_invalid) ... ok
+test_zero_and_no_limit (test_audit.CLI.test_zero_and_no_limit) ... ok
+test_zero_k (test_audit.CLI.test_zero_k) ... ok
+test_zero_sensitivity_review (test_audit.CLI.test_zero_sensitivity_review) ... ok
+test_zero_uncertainty_review (test_audit.CLI.test_zero_uncertainty_review) ... ok
+
+----------------------------------------------------------------------
+Ran 44 tests in 2.737s
+
+OK
